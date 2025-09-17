@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Michael's Resume</title>
+    <link rel="stylesheet" href="projects.css" type="text/css">
+</head>
+<body>
+    <div id="page-wrapper">
+        <header>
+            <h1>Michael's Resume</h1>
+            <p>Welcome to my webpage</p>
+        </header>
+        <div id="container">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../education/edu.html">Education</a></li>
+                    <li><a href="../exp/exp.html">Experience</a></li>
+                    <li><a href="../ref/ref.html">References</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="../hobbies/hobbies.html">Hobbies</a></li>
+                </ul>
+            </nav>
+            <main>
+                <h2> Calculator </h2>
+                <div id="calculator">
+                    <input id="one" type="text" placeholder="Enter a number"/>
+                    <input id="two" type="text" placeholder="Enter a number"/>
+                </div>
+                <div id="buttons">
+                    <button onclick="doAdd()">+</button>
+                    <button onclick="doSub()">-</button>
+                    <button onclick="doMul()">*</button>
+                    <button onclick="doDiv()">/</button>
+                    <button onclick="power()">**</button>
+                    <button onclick="clearAll()">Clear</button>
+                </div>
+                <h3> Output </h3>
+                <div id="out">
+                    <h4 id="output"></h4>
+                </div>
+            </main>
+        </div>
+            <footer>
+                <p>All rights reserved by Michael Gorman <a href="">Credits</a> &#169;</p>
+            </footer>
+    </div>
+    <script src="../index.js"></script>
+</body>
+</html>
